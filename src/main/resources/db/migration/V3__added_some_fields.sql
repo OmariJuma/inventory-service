@@ -1,0 +1,1 @@
+ALTER TABLE inventory ADD product_id bigint, ADD reserved_quantity integer;

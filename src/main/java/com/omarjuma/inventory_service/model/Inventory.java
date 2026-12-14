@@ -18,8 +18,10 @@ public class Inventory {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
+    private Long productId;
     private String sku;
     private int quantity;
+    private int reservedQuantity;
     private Instant createdAt;
     private Instant updatedAt;
 }
